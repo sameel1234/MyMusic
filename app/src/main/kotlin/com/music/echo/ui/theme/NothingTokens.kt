@@ -25,7 +25,7 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import echo.music.iad1tya.R
 
-val NothingRed = Color(0xFFD71921)
+val NothingRed = Color(0xFF9B5CFF)
 
 @Immutable
 data class NothingTokens(
