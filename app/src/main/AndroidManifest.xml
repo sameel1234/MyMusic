@@ -558,9 +558,9 @@
             android:label="@string/widget_music_player">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="echo.music.iad1tya.widget.PLAY_PAUSE" />
-                <action android:name="echo.music.iad1tya.widget.LIKE" />
-                <action android:name="echo.music.iad1tya.widget.UPDATE_WIDGET" />
+                <action android:name="com.music.echo.widget.PLAY_PAUSE" />
+                <action android:name="com.music.echo.widget.LIKE" />
+                <action android:name="com.music.echo.widget.UPDATE_WIDGET" />
             </intent-filter>
 
             <meta-data
